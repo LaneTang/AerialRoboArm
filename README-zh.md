@@ -23,6 +23,7 @@
 ## 快速导航
 
 - [TL;DR](#tldr)
+- [Final Prototype](#final-prototype)
 - [项目速览](#项目速览)
 - [实机展示](#实机展示)
 - [系统架构](#系统架构)
@@ -48,6 +49,12 @@
 - 调试方式：**115200 8N1 串口 testbench**
 - 实机结果：在当前 12 V 原型供电与机械重力负载条件下，**45° 目标指令可稳定保持在约 30° 的力矩平衡位置**
 - 资源占用：**RAM 20,104 B / 20 KB = 98.16%**，**FLASH 65,412 B / 64 KB = 99.81%**
+
+---
+
+## Final Prototype
+
+https://github.com/user-attachments/assets/3dd43cc5-a363-406b-a598-884c91f10435
 
 ---
 
