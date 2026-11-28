@@ -23,6 +23,7 @@
 ## Quick Navigation
 
 - [TL;DR](#tldr)
+- [Final Prototype](#final-prototype)
 - [Project Snapshot](#project-snapshot)
 - [Hardware Demo](#hardware-demo)
 - [System Architecture](#system-architecture)
@@ -48,6 +49,12 @@
 - Debug interface: **115200 8N1 serial testbench**
 - Hardware result: under the current 12 V prototype setup and mechanical gravity load, a **45° command reaches a stable torque-balance position around 30°**
 - Resource usage: **RAM 20,104 B / 20 KB = 98.16%**, **FLASH 65,412 B / 64 KB = 99.81%**
+
+---
+
+## Final Prototype
+
+https://github.com/user-attachments/assets/3dd43cc5-a363-406b-a598-884c91f10435
 
 ---
 
