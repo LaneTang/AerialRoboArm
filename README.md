@@ -20,24 +20,6 @@
 
 ---
 
-## Quick Navigation
-
-- [TL;DR](#tldr)
-- [Final Prototype](#final-prototype)
-- [Project Snapshot](#project-snapshot)
-- [Hardware Demo](#hardware-demo)
-- [System Architecture](#system-architecture)
-- [Hardware Platform](#hardware-platform)
-- [Build and Run](#build-and-run)
-- [Repository Structure](#repository-structure)
-- [My Work](#my-work)
-- [Development Workflow](#development-workflow)
-- [Documentation](#documentation)
-- [Limitations](#limitations)
-- [Credits](#credits)
-
----
-
 ## TL;DR
 
 > AerialRoboArm is a real-hardware embedded robotics project for a lightweight UAV-mounted folding arm. It implements a complete electrical-control chain from STM32 peripheral abstraction and FreeRTOS dual-rate scheduling to BLDC closed-loop control, ELRS remote input, and on-board serial testbench validation.
